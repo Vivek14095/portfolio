@@ -248,6 +248,29 @@ nav .right a span{
     filter: brightness(.9);
 }
 
+.projects-section {
+    margin: 0 0 80px;
+    padding: 0 clamp(20px, 5vw, 50px);
+}
+
+.projects-section h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.projects-section article {
+    background: white;
+    border: 1px solid #d3d3d3;
+    border-radius: 10px;
+    padding: 22px;
+}
+
+.projects-section article p {
+    max-width: 72ch;
+    margin-top: 8px;
+    line-height: 1.65;
+}
+
 @media(max-width: 850px){
      /* SECTION 1: hero */
      .hero-section .text h2 {
