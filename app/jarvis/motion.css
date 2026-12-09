@@ -1,0 +1,57 @@
+html {
+  scroll-behavior: smooth;
+}
+
+.hero {
+  position: relative;
+  isolation: isolate;
+}
+
+.hero-atmosphere {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 72% 48%, #46c9ff24, transparent 56%),
+    repeating-radial-gradient(ellipse at 72% 48%, transparent 0 27px, #65caff10 28px 29px);
+  mask-image: radial-gradient(ellipse at 72% 48%, #000 12%, transparent 65%);
+}
+
+.screen {
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  box-shadow: 0 24px 80px #0008, 0 0 44px #50c8ff13;
+}
+
+.screen img {
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  scale: 1.045;
+}
+
+.grid article {
+  transition: border-color 220ms ease, background-color 220ms ease, box-shadow 220ms ease;
+}
+
+.grid article:hover {
+  border-color: #54839a;
+  background-color: #102636;
+  box-shadow: 0 10px 32px #0004;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .screen img {
+    scale: 1;
+  }
+
+  .grid article {
+    transition: none;
+  }
+}
